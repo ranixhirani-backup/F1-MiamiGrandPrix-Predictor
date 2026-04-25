@@ -1,0 +1,18 @@
+# virtual environment
+venv/
+
+# python
+__pycache__/
+*.pyc
+
+# fastf1 cache
+cache/
+
+# mac
+.DS_Store
+
+# jupyter
+.ipynb_checkpoints/
+
+# env vars
+.env
